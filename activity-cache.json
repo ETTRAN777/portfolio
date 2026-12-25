@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-24T19:24:45.405Z",
+  "generatedAt": "2026-12-25T19:12:08.952Z",
   "events": [
+    {
+      "source": "github",
+      "repo": "aquariumTool",
+      "date": "2026-12-25T05:40:18Z",
+      "tagClass": "push",
+      "tagLabel": "PUSH",
+      "message": "feat: Parameter page",
+      "commitCount": 1,
+      "additions": 308,
+      "deletions": 1,
+      "extra": "Parameters can now be copied as text to paste into your own AI\n\n- Parameter stats: tank details, livestock, plants and every reading by date\n\n- Detailed prompt: adds targets, log notes, water changes, additions and losses, then asks about trends",
+      "extraLabel": "Patch notes",
+      "url": "https://github.com/ETTRAN777/aquariumTool/commit/f0550772ad57ea72086f524e78b8c3d98cc66e5a"
+    },
+    {
+      "source": "github",
+      "repo": "aquariumTool",
+      "date": "2026-12-25T04:57:49Z",
+      "tagClass": "push",
+      "tagLabel": "PUSH",
+      "message": "V2.5 feat: Schedule - rework stay due completion history",
+      "commitCount": 1,
+      "additions": 908,
+      "deletions": 244,
+      "extra": "Stay due reminders now come back daily after a miss until they're done\n\n- Finishing late lets you keep the schedule or restart it from that day\n\n- A missed last one stays open until it's completed\n\nfeat: Completed section shows each finished reminder's history, with on time, late and missed counts\n\nfeat: AI import guide now covers adding past logs for established tanks\n\nfix: Stay due history can be undone properly, with one result per day\n\nfix: Research auto-fill no longer stretches the page, and closes after applying\n\nchange: Refreshed site descriptions and link previews",
+      "extraLabel": "Patch notes",
+      "url": "https://github.com/ETTRAN777/aquariumTool/commit/7b892e689ae45d3ff39b1fb2c52018952995e97a"
+    },
     {
       "source": "github",
       "repo": "aquariumTool",
